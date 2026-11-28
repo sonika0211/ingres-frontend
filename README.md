@@ -40,6 +40,28 @@ AI-driven conversational chatbot for querying India's groundwater assessment dat
 
    python build_db.py
 
+## Frontend
+
+The React interface provides the AI chat and groundwater map side by side.
+
+1. Install frontend dependencies:
+
+   cd frontend
+   npm install
+
+2. Start the API:
+
+   cd ..
+   uvicorn app.api:app --reload --port 8000
+
+3. Start the frontend:
+
+   cd frontend
+   npm run dev
+
+Open the Vite URL shown in the terminal. The UI falls back to demo mode if `ingres.db`
+or the API is unavailable. No simulated groundwater values are used.
+
 ## Project Structure
 
 ingres-chatbot/
